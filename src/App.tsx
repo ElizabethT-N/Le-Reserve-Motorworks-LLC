@@ -3,7 +3,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Gallery from './components/Gallery';
 import Services from './components/Services';
-import EstimateForm from './components/EstimateForm';
+// import EstimateForm from './components/EstimateForm';
 import Footer from './components/Footer';
 
 function App() {
