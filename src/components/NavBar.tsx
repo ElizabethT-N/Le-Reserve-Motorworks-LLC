@@ -8,7 +8,7 @@ const NavBar = () => {
     { id: 'about', label: 'About' },
     { id: 'gallery', label: 'Gallery' },
     { id: 'services', label: 'Services' },
-    { id: 'estimate', label: 'Estimate' },
+    // { id: 'estimate', label: 'Estimate' },
   ];
 
   useEffect(() => {

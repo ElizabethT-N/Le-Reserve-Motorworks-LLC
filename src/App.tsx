@@ -14,7 +14,7 @@ function App() {
       <About />
       <Gallery />
       <Services />
-      <EstimateForm />
+      {/* <EstimateForm /> */}
       <Footer />
     </div>
   );

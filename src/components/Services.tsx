@@ -15,6 +15,12 @@ const Services = () => {
       icon: '🎨',
     },
     {
+  id: 'interior-restoration',
+  title: 'Leather, Vinyl & Plastic Restoration',
+  description: 'Professional repair and refinishing of worn, faded, cracked, or damaged interior surfaces, including seats, dashboards, door panels, and trim',
+  icon: '🧵',
+},
+    {
       id: 'mobile-service',
       title: 'Mobile Appointments',
       description: 'Convenient on-site service throughout Georgia',

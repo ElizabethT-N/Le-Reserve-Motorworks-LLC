@@ -2,18 +2,18 @@ import { motion } from 'framer-motion';
 import ReactMarkdown from 'react-markdown';
 
 // Import the markdown content directly
-const aboutContent = `# About Le Reserve Motorworks
 
-I'm Elizabeth Nguyen, a Ferrari Master Technician turned restoration specialist.
-While rooted in Ferrari expertise, I provide interior trim restoration for Lamborghini, Maserati, and other rare exotics and collectible vehicles.
+const aboutContent = `I'm Elizabeth Nguyen, a former Ferrari Master Technician turned automotive interior restoration specialist. With a background in Ferrari and other high-end automotive brands, I specialize in restoring and preserving the interiors of exotic and luxury vehicles, including Ferrari, Lamborghini, Maserati, Porsche, and other collectible automobiles.
 
-**What I do**
-- Restore sticky/soft-touch trims to factory-like finish
-- Refinish buttons, switches, and bezels
-- Precision stenciling and iconography recreation
-- Mobile + nationwide mail-in
+**What I Do**
+- **Sticky Trim Restoration:** Remove deteriorated soft-touch coatings and restore factory-like finishes.
+- **Leather Restoration & Repair:** Repair cracks, scuffs, fading, and wear on seats, dashboards, door panels, and other leather surfaces.
+- **Vinyl & Plastic Restoration:** Repair and refinish damaged, worn, or discolored interior components.
+- **Stencil Recreation:** Recreate worn or missing symbols, lettering, and factory-style iconography.
+- **Mobile & Mail-In Services:** Convenient mobile appointments and nationwide mail-in restoration services.
 
-My goal is simple: make your cabin feel right again. Clean, precise, and built to last.`;
+My goal is simple: to preserve the originality of your vehicle's interior through careful craftsmanship, attention to detail, and lasting results.`;
+
 
 const About = () => {
   return (
